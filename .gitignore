@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables (API keys)
+.env
+
+# Database files
+*.sqlite
+*.db
+
+# Excel Data (Keep your private store data local)
+*.xlsx
+*.xls
+
+# OS generated files
+.DS_Store

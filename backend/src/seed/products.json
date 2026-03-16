@@ -1,0 +1,4 @@
+[
+  { "brand": "IMFL Product 1", "sizes": [ { "sizeLabel": "750ml", "qty": 50, "mrp": 799 } ] },
+  { "brand": "IMFL Product 2", "sizes": [ { "sizeLabel": "750ml", "qty": 30, "mrp": 899 } ] }
+]
